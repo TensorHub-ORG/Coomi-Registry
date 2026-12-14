@@ -1,956 +1,956 @@
 {
-  "generated_at": "2026-12-13T16:12:19Z",
+  "generated_at": "2026-12-14T17:40:52Z",
   "skills": {
     "systematic-debugging": {
-      "stars": 337161,
-      "forks": 30099,
+      "stars": 337741,
+      "forks": 30162,
       "downloads_total": 0,
       "downloads_30d": 0,
       "pushed_at": "2026-12-12T00:33:23Z"
     },
     "requesting-code-review": {
-      "stars": 337161,
-      "forks": 30099,
+      "stars": 337741,
+      "forks": 30162,
       "downloads_total": 0,
       "downloads_30d": 0,
       "pushed_at": "2026-12-12T00:33:23Z"
     },
     "brainstorming": {
-      "stars": 337161,
-      "forks": 30099,
+      "stars": 337741,
+      "forks": 30162,
       "downloads_total": 0,
       "downloads_30d": 0,
       "pushed_at": "2026-12-12T00:33:23Z"
     },
     "dispatching-parallel-agents": {
-      "stars": 337161,
-      "forks": 30099,
+      "stars": 337741,
+      "forks": 30162,
       "downloads_total": 0,
       "downloads_30d": 0,
       "pushed_at": "2026-12-12T00:33:23Z"
     },
     "executing-plans": {
-      "stars": 337161,
-      "forks": 30099,
+      "stars": 337741,
+      "forks": 30162,
       "downloads_total": 0,
       "downloads_30d": 0,
       "pushed_at": "2026-12-12T00:33:23Z"
     },
     "finishing-a-development-branch": {
-      "stars": 337161,
-      "forks": 30099,
+      "stars": 337741,
+      "forks": 30162,
       "downloads_total": 0,
       "downloads_30d": 0,
       "pushed_at": "2026-12-12T00:33:23Z"
     },
     "receiving-code-review": {
-      "stars": 337161,
-      "forks": 30099,
+      "stars": 337741,
+      "forks": 30162,
       "downloads_total": 0,
       "downloads_30d": 0,
       "pushed_at": "2026-12-12T00:33:23Z"
     },
     "subagent-driven-development": {
-      "stars": 337161,
-      "forks": 30099,
+      "stars": 337741,
+      "forks": 30162,
       "downloads_total": 0,
       "downloads_30d": 0,
       "pushed_at": "2026-12-12T00:33:23Z"
     },
     "test-driven-development": {
-      "stars": 337161,
-      "forks": 30099,
+      "stars": 337741,
+      "forks": 30162,
       "downloads_total": 0,
       "downloads_30d": 0,
       "pushed_at": "2026-12-12T00:33:23Z"
     },
     "using-git-worktrees": {
-      "stars": 337161,
-      "forks": 30099,
+      "stars": 337741,
+      "forks": 30162,
       "downloads_total": 0,
       "downloads_30d": 0,
       "pushed_at": "2026-12-12T00:33:23Z"
     },
     "using-superpowers": {
-      "stars": 337161,
-      "forks": 30099,
+      "stars": 337741,
+      "forks": 30162,
       "downloads_total": 0,
       "downloads_30d": 0,
       "pushed_at": "2026-12-12T00:33:23Z"
     },
     "verification-before-completion": {
-      "stars": 337161,
-      "forks": 30099,
+      "stars": 337741,
+      "forks": 30162,
       "downloads_total": 0,
       "downloads_30d": 0,
       "pushed_at": "2026-12-12T00:33:23Z"
     },
     "writing-plans": {
-      "stars": 337161,
-      "forks": 30099,
+      "stars": 337741,
+      "forks": 30162,
       "downloads_total": 0,
       "downloads_30d": 0,
       "pushed_at": "2026-12-12T00:33:23Z"
     },
     "writing-skills": {
-      "stars": 337161,
-      "forks": 30099,
+      "stars": 337741,
+      "forks": 30162,
       "downloads_total": 0,
       "downloads_30d": 0,
       "pushed_at": "2026-12-12T00:33:23Z"
     },
     "auth-implementation-patterns": {
-      "stars": 43545,
-      "forks": 4609,
+      "stars": 43580,
+      "forks": 4616,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T15:42:04Z"
+      "pushed_at": "2026-12-14T17:34:46Z"
     },
     "bazel-build-optimization": {
-      "stars": 43545,
-      "forks": 4609,
+      "stars": 43580,
+      "forks": 4616,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T15:42:04Z"
+      "pushed_at": "2026-12-14T17:34:46Z"
     },
     "debugging-strategies": {
-      "stars": 43545,
-      "forks": 4609,
+      "stars": 43580,
+      "forks": 4616,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T15:42:04Z"
+      "pushed_at": "2026-12-14T17:34:46Z"
     },
     "e2e-testing-patterns": {
-      "stars": 43545,
-      "forks": 4609,
+      "stars": 43580,
+      "forks": 4616,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T15:42:04Z"
+      "pushed_at": "2026-12-14T17:34:46Z"
     },
     "error-handling-patterns": {
-      "stars": 43545,
-      "forks": 4609,
+      "stars": 43580,
+      "forks": 4616,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T15:42:04Z"
+      "pushed_at": "2026-12-14T17:34:46Z"
     },
     "monorepo-management": {
-      "stars": 43545,
-      "forks": 4609,
+      "stars": 43580,
+      "forks": 4616,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T15:42:04Z"
+      "pushed_at": "2026-12-14T17:34:46Z"
     },
     "nx-workspace-patterns": {
-      "stars": 43545,
-      "forks": 4609,
+      "stars": 43580,
+      "forks": 4616,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T15:42:04Z"
+      "pushed_at": "2026-12-14T17:34:46Z"
     },
     "sql-optimization-patterns": {
-      "stars": 43545,
-      "forks": 4609,
+      "stars": 43580,
+      "forks": 4616,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T15:42:04Z"
+      "pushed_at": "2026-12-14T17:34:46Z"
     },
     "turborepo-caching": {
-      "stars": 43545,
-      "forks": 4609,
+      "stars": 43580,
+      "forks": 4616,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T15:42:04Z"
+      "pushed_at": "2026-12-14T17:34:46Z"
     },
     "async-python-patterns": {
-      "stars": 43545,
-      "forks": 4609,
+      "stars": 43580,
+      "forks": 4616,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T15:42:04Z"
+      "pushed_at": "2026-12-14T17:34:46Z"
     },
     "python-anti-patterns": {
-      "stars": 43545,
-      "forks": 4609,
+      "stars": 43580,
+      "forks": 4616,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T15:42:04Z"
+      "pushed_at": "2026-12-14T17:34:46Z"
     },
     "python-background-jobs": {
-      "stars": 43545,
-      "forks": 4609,
+      "stars": 43580,
+      "forks": 4616,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T15:42:04Z"
+      "pushed_at": "2026-12-14T17:34:46Z"
     },
     "python-code-style": {
-      "stars": 43545,
-      "forks": 4609,
+      "stars": 43580,
+      "forks": 4616,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T15:42:04Z"
+      "pushed_at": "2026-12-14T17:34:46Z"
     },
     "python-configuration": {
-      "stars": 43545,
-      "forks": 4609,
+      "stars": 43580,
+      "forks": 4616,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T15:42:04Z"
+      "pushed_at": "2026-12-14T17:34:46Z"
     },
     "python-design-patterns": {
-      "stars": 43545,
-      "forks": 4609,
+      "stars": 43580,
+      "forks": 4616,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T15:42:04Z"
+      "pushed_at": "2026-12-14T17:34:46Z"
     },
     "python-error-handling": {
-      "stars": 43545,
-      "forks": 4609,
+      "stars": 43580,
+      "forks": 4616,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T15:42:04Z"
+      "pushed_at": "2026-12-14T17:34:46Z"
     },
     "python-observability": {
-      "stars": 43545,
-      "forks": 4609,
+      "stars": 43580,
+      "forks": 4616,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T15:42:04Z"
+      "pushed_at": "2026-12-14T17:34:46Z"
     },
     "python-packaging": {
-      "stars": 43545,
-      "forks": 4609,
+      "stars": 43580,
+      "forks": 4616,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T15:42:04Z"
+      "pushed_at": "2026-12-14T17:34:46Z"
     },
     "python-performance-optimization": {
-      "stars": 43545,
-      "forks": 4609,
+      "stars": 43580,
+      "forks": 4616,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T15:42:04Z"
+      "pushed_at": "2026-12-14T17:34:46Z"
     },
     "python-project-structure": {
-      "stars": 43545,
-      "forks": 4609,
+      "stars": 43580,
+      "forks": 4616,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T15:42:04Z"
+      "pushed_at": "2026-12-14T17:34:46Z"
     },
     "python-resilience": {
-      "stars": 43545,
-      "forks": 4609,
+      "stars": 43580,
+      "forks": 4616,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T15:42:04Z"
+      "pushed_at": "2026-12-14T17:34:46Z"
     },
     "python-resource-management": {
-      "stars": 43545,
-      "forks": 4609,
+      "stars": 43580,
+      "forks": 4616,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T15:42:04Z"
+      "pushed_at": "2026-12-14T17:34:46Z"
     },
     "python-testing-patterns": {
-      "stars": 43545,
-      "forks": 4609,
+      "stars": 43580,
+      "forks": 4616,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T15:42:04Z"
+      "pushed_at": "2026-12-14T17:34:46Z"
     },
     "python-type-safety": {
-      "stars": 43545,
-      "forks": 4609,
+      "stars": 43580,
+      "forks": 4616,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T15:42:04Z"
+      "pushed_at": "2026-12-14T17:34:46Z"
     },
     "uv-package-manager": {
-      "stars": 43545,
-      "forks": 4609,
+      "stars": 43580,
+      "forks": 4616,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T15:42:04Z"
+      "pushed_at": "2026-12-14T17:34:46Z"
     },
     "architecture-patterns": {
-      "stars": 43545,
-      "forks": 4609,
+      "stars": 43580,
+      "forks": 4616,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T15:42:04Z"
+      "pushed_at": "2026-12-14T17:34:46Z"
     },
     "cqrs-implementation": {
-      "stars": 43545,
-      "forks": 4609,
+      "stars": 43580,
+      "forks": 4616,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T15:42:04Z"
+      "pushed_at": "2026-12-14T17:34:46Z"
     },
     "microservices-patterns": {
-      "stars": 43545,
-      "forks": 4609,
+      "stars": 43580,
+      "forks": 4616,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T15:42:04Z"
+      "pushed_at": "2026-12-14T17:34:46Z"
     },
     "saga-orchestration": {
-      "stars": 43545,
-      "forks": 4609,
+      "stars": 43580,
+      "forks": 4616,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T15:42:04Z"
+      "pushed_at": "2026-12-14T17:34:46Z"
     },
     "temporal-python-testing": {
-      "stars": 43545,
-      "forks": 4609,
+      "stars": 43580,
+      "forks": 4616,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T15:42:04Z"
+      "pushed_at": "2026-12-14T17:34:46Z"
     },
     "workflow-orchestration-patterns": {
-      "stars": 43545,
-      "forks": 4609,
+      "stars": 43580,
+      "forks": 4616,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T15:42:04Z"
+      "pushed_at": "2026-12-14T17:34:46Z"
     },
     "nextjs-app-router-patterns": {
-      "stars": 43545,
-      "forks": 4609,
+      "stars": 43580,
+      "forks": 4616,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T15:42:04Z"
+      "pushed_at": "2026-12-14T17:34:46Z"
     },
     "react-native-architecture": {
-      "stars": 43545,
-      "forks": 4609,
+      "stars": 43580,
+      "forks": 4616,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T15:42:04Z"
+      "pushed_at": "2026-12-14T17:34:46Z"
     },
     "react-state-management": {
-      "stars": 43545,
-      "forks": 4609,
+      "stars": 43580,
+      "forks": 4616,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T15:42:04Z"
+      "pushed_at": "2026-12-14T17:34:46Z"
     },
     "tailwind-design-system": {
-      "stars": 43545,
-      "forks": 4609,
+      "stars": 43580,
+      "forks": 4616,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T15:42:04Z"
+      "pushed_at": "2026-12-14T17:34:46Z"
     },
     "airflow-dag-patterns": {
-      "stars": 43545,
-      "forks": 4609,
+      "stars": 43580,
+      "forks": 4616,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T15:42:04Z"
+      "pushed_at": "2026-12-14T17:34:46Z"
     },
     "data-quality-frameworks": {
-      "stars": 43545,
-      "forks": 4609,
+      "stars": 43580,
+      "forks": 4616,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T15:42:04Z"
+      "pushed_at": "2026-12-14T17:34:46Z"
     },
     "dbt-transformation-patterns": {
-      "stars": 43545,
-      "forks": 4609,
+      "stars": 43580,
+      "forks": 4616,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T15:42:04Z"
+      "pushed_at": "2026-12-14T17:34:46Z"
     },
     "spark-optimization": {
-      "stars": 43545,
-      "forks": 4609,
+      "stars": 43580,
+      "forks": 4616,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T15:42:04Z"
+      "pushed_at": "2026-12-14T17:34:46Z"
     },
     "gitops-workflow": {
-      "stars": 43545,
-      "forks": 4609,
+      "stars": 43580,
+      "forks": 4616,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T15:42:04Z"
+      "pushed_at": "2026-12-14T17:34:46Z"
     },
     "helm-chart-scaffolding": {
-      "stars": 43545,
-      "forks": 4609,
+      "stars": 43580,
+      "forks": 4616,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T15:42:04Z"
+      "pushed_at": "2026-12-14T17:34:46Z"
     },
     "k8s-manifest-generator": {
-      "stars": 43545,
-      "forks": 4609,
+      "stars": 43580,
+      "forks": 4616,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T15:42:04Z"
+      "pushed_at": "2026-12-14T17:34:46Z"
     },
     "k8s-security-policies": {
-      "stars": 43545,
-      "forks": 4609,
+      "stars": 43580,
+      "forks": 4616,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T15:42:04Z"
+      "pushed_at": "2026-12-14T17:34:46Z"
     },
     "cost-optimization": {
-      "stars": 43545,
-      "forks": 4609,
+      "stars": 43580,
+      "forks": 4616,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T15:42:04Z"
+      "pushed_at": "2026-12-14T17:34:46Z"
     },
     "terraform-module-library": {
-      "stars": 43545,
-      "forks": 4609,
+      "stars": 43580,
+      "forks": 4616,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T15:42:04Z"
+      "pushed_at": "2026-12-14T17:34:46Z"
     },
     "istio-traffic-management": {
-      "stars": 43545,
-      "forks": 4609,
+      "stars": 43580,
+      "forks": 4616,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T15:42:04Z"
+      "pushed_at": "2026-12-14T17:34:46Z"
     },
     "multi-cloud-architecture": {
-      "stars": 43545,
-      "forks": 4609,
+      "stars": 43580,
+      "forks": 4616,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T15:42:04Z"
+      "pushed_at": "2026-12-14T17:34:46Z"
     },
     "deployment-pipeline-design": {
-      "stars": 43545,
-      "forks": 4609,
+      "stars": 43580,
+      "forks": 4616,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T15:42:04Z"
+      "pushed_at": "2026-12-14T17:34:46Z"
     },
     "github-actions-templates": {
-      "stars": 43545,
-      "forks": 4609,
+      "stars": 43580,
+      "forks": 4616,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T15:42:04Z"
+      "pushed_at": "2026-12-14T17:34:46Z"
     },
     "secrets-management": {
-      "stars": 43545,
-      "forks": 4609,
+      "stars": 43580,
+      "forks": 4616,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T15:42:04Z"
+      "pushed_at": "2026-12-14T17:34:46Z"
     },
     "attack-tree-construction": {
-      "stars": 43545,
-      "forks": 4609,
+      "stars": 43580,
+      "forks": 4616,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T15:42:04Z"
+      "pushed_at": "2026-12-14T17:34:46Z"
     },
     "sast-configuration": {
-      "stars": 43545,
-      "forks": 4609,
+      "stars": 43580,
+      "forks": 4616,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T15:42:04Z"
+      "pushed_at": "2026-12-14T17:34:46Z"
     },
     "stride-analysis-patterns": {
-      "stars": 43545,
-      "forks": 4609,
+      "stars": 43580,
+      "forks": 4616,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T15:42:04Z"
+      "pushed_at": "2026-12-14T17:34:46Z"
     },
     "threat-mitigation-mapping": {
-      "stars": 43545,
-      "forks": 4609,
+      "stars": 43580,
+      "forks": 4616,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T15:42:04Z"
+      "pushed_at": "2026-12-14T17:34:46Z"
     },
     "distributed-tracing": {
-      "stars": 43545,
-      "forks": 4609,
+      "stars": 43580,
+      "forks": 4616,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T15:42:04Z"
+      "pushed_at": "2026-12-14T17:34:46Z"
     },
     "grafana-dashboards": {
-      "stars": 43545,
-      "forks": 4609,
+      "stars": 43580,
+      "forks": 4616,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T15:42:04Z"
+      "pushed_at": "2026-12-14T17:34:46Z"
     },
     "prometheus-configuration": {
-      "stars": 43545,
-      "forks": 4609,
+      "stars": 43580,
+      "forks": 4616,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T15:42:04Z"
+      "pushed_at": "2026-12-14T17:34:46Z"
     },
     "slo-implementation": {
-      "stars": 43545,
-      "forks": 4609,
+      "stars": 43580,
+      "forks": 4616,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T15:42:04Z"
+      "pushed_at": "2026-12-14T17:34:46Z"
     },
     "embedding-strategies": {
-      "stars": 43545,
-      "forks": 4609,
+      "stars": 43580,
+      "forks": 4616,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T15:42:04Z"
+      "pushed_at": "2026-12-14T17:34:46Z"
     },
     "rag-implementation": {
-      "stars": 43545,
-      "forks": 4609,
+      "stars": 43580,
+      "forks": 4616,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T15:42:04Z"
+      "pushed_at": "2026-12-14T17:34:46Z"
     },
     "prompt-engineering-patterns": {
-      "stars": 43545,
-      "forks": 4609,
+      "stars": 43580,
+      "forks": 4616,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T15:42:04Z"
+      "pushed_at": "2026-12-14T17:34:46Z"
     },
     "llm-evaluation": {
-      "stars": 43545,
-      "forks": 4609,
+      "stars": 43580,
+      "forks": 4616,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T15:42:04Z"
+      "pushed_at": "2026-12-14T17:34:46Z"
     },
     "postgresql-design": {
-      "stars": 43545,
-      "forks": 4609,
+      "stars": 43580,
+      "forks": 4616,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T15:42:04Z"
+      "pushed_at": "2026-12-14T17:34:46Z"
     },
     "javascript-testing-patterns": {
-      "stars": 43545,
-      "forks": 4609,
+      "stars": 43580,
+      "forks": 4616,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T15:42:04Z"
+      "pushed_at": "2026-12-14T17:34:46Z"
     },
     "modern-javascript-patterns": {
-      "stars": 43545,
-      "forks": 4609,
+      "stars": 43580,
+      "forks": 4616,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T15:42:04Z"
+      "pushed_at": "2026-12-14T17:34:46Z"
     },
     "nodejs-backend-patterns": {
-      "stars": 43545,
-      "forks": 4609,
+      "stars": 43580,
+      "forks": 4616,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T15:42:04Z"
+      "pushed_at": "2026-12-14T17:34:46Z"
     },
     "typescript-advanced-types": {
-      "stars": 43545,
-      "forks": 4609,
+      "stars": 43580,
+      "forks": 4616,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T15:42:04Z"
+      "pushed_at": "2026-12-14T17:34:46Z"
     },
     "bash-defensive-patterns": {
-      "stars": 43545,
-      "forks": 4609,
+      "stars": 43580,
+      "forks": 4616,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T15:42:04Z"
+      "pushed_at": "2026-12-14T17:34:46Z"
     },
     "bats-testing-patterns": {
-      "stars": 43545,
-      "forks": 4609,
+      "stars": 43580,
+      "forks": 4616,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T15:42:04Z"
+      "pushed_at": "2026-12-14T17:34:46Z"
     },
     "go-concurrency-patterns": {
-      "stars": 43545,
-      "forks": 4609,
+      "stars": 43580,
+      "forks": 4616,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T15:42:04Z"
+      "pushed_at": "2026-12-14T17:34:46Z"
     },
     "memory-safety-patterns": {
-      "stars": 43545,
-      "forks": 4609,
+      "stars": 43580,
+      "forks": 4616,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T15:42:04Z"
+      "pushed_at": "2026-12-14T17:34:46Z"
     },
     "rust-async-patterns": {
-      "stars": 43545,
-      "forks": 4609,
+      "stars": 43580,
+      "forks": 4616,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T15:42:04Z"
+      "pushed_at": "2026-12-14T17:34:46Z"
     },
     "incident-runbook-templates": {
-      "stars": 43545,
-      "forks": 4609,
+      "stars": 43580,
+      "forks": 4616,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T15:42:04Z"
+      "pushed_at": "2026-12-14T17:34:46Z"
     },
     "postmortem-writing": {
-      "stars": 43545,
-      "forks": 4609,
+      "stars": 43580,
+      "forks": 4616,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T15:42:04Z"
+      "pushed_at": "2026-12-14T17:34:46Z"
     },
     "acquire-codebase-knowledge": {
-      "stars": 42091,
-      "forks": 5564,
+      "stars": 42121,
+      "forks": 5578,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T20:42:40Z"
+      "pushed_at": "2026-12-14T04:54:12Z"
     },
     "agent-governance": {
-      "stars": 42091,
-      "forks": 5564,
+      "stars": 42121,
+      "forks": 5578,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T20:42:40Z"
+      "pushed_at": "2026-12-14T04:54:12Z"
     },
     "ai-prompt-engineering-safety-review": {
-      "stars": 42091,
-      "forks": 5564,
+      "stars": 42121,
+      "forks": 5578,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T20:42:40Z"
+      "pushed_at": "2026-12-14T04:54:12Z"
     },
     "architecture-blueprint-generator": {
-      "stars": 42091,
-      "forks": 5564,
+      "stars": 42121,
+      "forks": 5578,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T20:42:40Z"
+      "pushed_at": "2026-12-14T04:54:12Z"
     },
     "create-specification": {
-      "stars": 42091,
-      "forks": 5564,
+      "stars": 42121,
+      "forks": 5578,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T20:42:40Z"
+      "pushed_at": "2026-12-14T04:54:12Z"
     },
     "create-implementation-plan": {
-      "stars": 42091,
-      "forks": 5564,
+      "stars": 42121,
+      "forks": 5578,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T20:42:40Z"
+      "pushed_at": "2026-12-14T04:54:12Z"
     },
     "prd": {
-      "stars": 42091,
-      "forks": 5564,
+      "stars": 42121,
+      "forks": 5578,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T20:42:40Z"
+      "pushed_at": "2026-12-14T04:54:12Z"
     },
     "create-architectural-decision-record": {
-      "stars": 42091,
-      "forks": 5564,
+      "stars": 42121,
+      "forks": 5578,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T20:42:40Z"
+      "pushed_at": "2026-12-14T04:54:12Z"
     },
     "conventional-commit": {
-      "stars": 42091,
-      "forks": 5564,
+      "stars": 42121,
+      "forks": 5578,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T20:42:40Z"
+      "pushed_at": "2026-12-14T04:54:12Z"
     },
     "git-commit": {
-      "stars": 42091,
-      "forks": 5564,
+      "stars": 42121,
+      "forks": 5578,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T20:42:40Z"
+      "pushed_at": "2026-12-14T04:54:12Z"
     },
     "gitmoji": {
-      "stars": 42091,
-      "forks": 5564,
+      "stars": 42121,
+      "forks": 5578,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T20:42:40Z"
+      "pushed_at": "2026-12-14T04:54:12Z"
     },
     "conventional-branch": {
-      "stars": 42091,
-      "forks": 5564,
+      "stars": 42121,
+      "forks": 5578,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T20:42:40Z"
+      "pushed_at": "2026-12-14T04:54:12Z"
     },
     "github-actions-hardening": {
-      "stars": 42091,
-      "forks": 5564,
+      "stars": 42121,
+      "forks": 5578,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T20:42:40Z"
+      "pushed_at": "2026-12-14T04:54:12Z"
     },
     "multi-stage-dockerfile": {
-      "stars": 42091,
-      "forks": 5564,
+      "stars": 42121,
+      "forks": 5578,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T20:42:40Z"
+      "pushed_at": "2026-12-14T04:54:12Z"
     },
     "secret-scanning": {
-      "stars": 42091,
-      "forks": 5564,
+      "stars": 42121,
+      "forks": 5578,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T20:42:40Z"
+      "pushed_at": "2026-12-14T04:54:12Z"
     },
     "sql-optimization": {
-      "stars": 42091,
-      "forks": 5564,
+      "stars": 42121,
+      "forks": 5578,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T20:42:40Z"
+      "pushed_at": "2026-12-14T04:54:12Z"
     },
     "postgresql-optimization": {
-      "stars": 42091,
-      "forks": 5564,
+      "stars": 42121,
+      "forks": 5578,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T20:42:40Z"
+      "pushed_at": "2026-12-14T04:54:12Z"
     },
     "threat-model-analyst": {
-      "stars": 42091,
-      "forks": 5564,
+      "stars": 42121,
+      "forks": 5578,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T20:42:40Z"
+      "pushed_at": "2026-12-14T04:54:12Z"
     },
     "incident-postmortem": {
-      "stars": 42091,
-      "forks": 5564,
+      "stars": 42121,
+      "forks": 5578,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T20:42:40Z"
+      "pushed_at": "2026-12-14T04:54:12Z"
     },
     "meeting-minutes": {
-      "stars": 42091,
-      "forks": 5564,
+      "stars": 42121,
+      "forks": 5578,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T20:42:40Z"
+      "pushed_at": "2026-12-14T04:54:12Z"
     },
     "performance-review-writer": {
-      "stars": 42091,
-      "forks": 5564,
+      "stars": 42121,
+      "forks": 5578,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T20:42:40Z"
+      "pushed_at": "2026-12-14T04:54:12Z"
     },
     "email-drafter": {
-      "stars": 42091,
-      "forks": 5564,
+      "stars": 42121,
+      "forks": 5578,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T20:42:40Z"
+      "pushed_at": "2026-12-14T04:54:12Z"
     },
     "technical-job-search": {
-      "stars": 42091,
-      "forks": 5564,
+      "stars": 42121,
+      "forks": 5578,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T20:42:40Z"
+      "pushed_at": "2026-12-14T04:54:12Z"
     },
     "prompt-optimizer": {
-      "stars": 42091,
-      "forks": 5564,
+      "stars": 42121,
+      "forks": 5578,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T20:42:40Z"
+      "pushed_at": "2026-12-14T04:54:12Z"
     },
     "generate-image": {
-      "stars": 42091,
-      "forks": 5564,
+      "stars": 42121,
+      "forks": 5578,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T20:42:40Z"
+      "pushed_at": "2026-12-14T04:54:12Z"
     },
     "draw-io-diagram-generator": {
-      "stars": 42091,
-      "forks": 5564,
+      "stars": 42121,
+      "forks": 5578,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T20:42:40Z"
+      "pushed_at": "2026-12-14T04:54:12Z"
     },
     "markdown-to-html": {
-      "stars": 42091,
-      "forks": 5564,
+      "stars": 42121,
+      "forks": 5578,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T20:42:40Z"
+      "pushed_at": "2026-12-14T04:54:12Z"
     },
     "create-github-issue-feature-from-specification": {
-      "stars": 42091,
-      "forks": 5564,
+      "stars": 42121,
+      "forks": 5578,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T20:42:40Z"
+      "pushed_at": "2026-12-14T04:54:12Z"
     },
     "unit-test-vue-pinia": {
-      "stars": 42091,
-      "forks": 5564,
+      "stars": 42121,
+      "forks": 5578,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T20:42:40Z"
+      "pushed_at": "2026-12-14T04:54:12Z"
     },
     "refactor": {
-      "stars": 42091,
-      "forks": 5564,
+      "stars": 42121,
+      "forks": 5578,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T20:42:40Z"
+      "pushed_at": "2026-12-14T04:54:12Z"
     },
     "tiny-stepping": {
-      "stars": 42091,
-      "forks": 5564,
+      "stars": 42121,
+      "forks": 5578,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T20:42:40Z"
+      "pushed_at": "2026-12-14T04:54:12Z"
     },
     "doublecheck": {
-      "stars": 42091,
-      "forks": 5564,
+      "stars": 42121,
+      "forks": 5578,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T20:42:40Z"
+      "pushed_at": "2026-12-14T04:54:12Z"
     },
     "diagnose": {
-      "stars": 42091,
-      "forks": 5564,
+      "stars": 42121,
+      "forks": 5578,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T20:42:40Z"
+      "pushed_at": "2026-12-14T04:54:12Z"
     },
     "code-tour": {
-      "stars": 42091,
-      "forks": 5564,
+      "stars": 42121,
+      "forks": 5578,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T20:42:40Z"
+      "pushed_at": "2026-12-14T04:54:12Z"
     },
     "quality-playbook": {
-      "stars": 42091,
-      "forks": 5564,
+      "stars": 42121,
+      "forks": 5578,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T20:42:40Z"
+      "pushed_at": "2026-12-14T04:54:12Z"
     }
   },
   "mcps": {
     "upstash-context7": {
-      "stars": 66344,
-      "forks": 3354,
-      "downloads_total": 2193,
-      "downloads_30d": 325,
-      "pushed_at": "2026-12-12T21:45:52Z"
+      "stars": 66400,
+      "forks": 3372,
+      "downloads_total": 2206,
+      "downloads_30d": 334,
+      "pushed_at": "2026-12-14T17:41:59Z"
     },
     "chrome-devtools-mcp": {
-      "stars": 63550,
-      "forks": 5046,
+      "stars": 63625,
+      "forks": 5045,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-11T17:44:21Z"
+      "pushed_at": "2026-12-14T10:00:19Z"
     },
     "codebase-memory-mcp": {
-      "stars": 49973,
-      "forks": 4160,
-      "downloads_total": 2388788,
-      "downloads_30d": 30494,
-      "pushed_at": "2026-12-12T21:38:54Z"
+      "stars": 50014,
+      "forks": 4162,
+      "downloads_total": 2409142,
+      "downloads_30d": 39841,
+      "pushed_at": "2026-12-14T03:06:21Z"
     },
     "playwright-mcp": {
-      "stars": 40981,
-      "forks": 3596,
-      "downloads_total": 101435,
+      "stars": 41022,
+      "forks": 3607,
+      "downloads_total": 101598,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-11T23:07:44Z"
+      "pushed_at": "2026-12-14T10:34:50Z"
     },
     "github-mcp-server": {
-      "stars": 35251,
-      "forks": 5543,
-      "downloads_total": 1894948,
-      "downloads_30d": 75738,
-      "pushed_at": "2026-12-11T13:29:39Z"
+      "stars": 35271,
+      "forks": 5552,
+      "downloads_total": 1908985,
+      "downloads_30d": 78621,
+      "pushed_at": "2026-12-14T17:01:17Z"
     },
     "serena": {
-      "stars": 32176,
-      "forks": 2224,
+      "stars": 32230,
+      "forks": 2231,
       "downloads_total": 1823,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-11T16:22:47Z"
+      "pushed_at": "2026-12-14T14:28:28Z"
     },
     "n8n-mcp": {
-      "stars": 23378,
-      "forks": 3681,
-      "downloads_total": 1195,
-      "downloads_30d": 223,
-      "pushed_at": "2026-12-11T19:57:58Z"
+      "stars": 23392,
+      "forks": 3683,
+      "downloads_total": 1197,
+      "downloads_30d": 225,
+      "pushed_at": "2026-12-14T09:47:59Z"
     },
     "xiaohongshu-mcp": {
-      "stars": 17694,
-      "forks": 2584,
-      "downloads_total": 623122,
-      "downloads_30d": 79219,
-      "pushed_at": "2026-12-12T17:27:37Z"
+      "stars": 17711,
+      "forks": 2587,
+      "downloads_total": 625163,
+      "downloads_30d": 81214,
+      "pushed_at": "2026-12-14T04:44:43Z"
     },
     "fastapi-mcp": {
       "stars": 12036,
-      "forks": 966,
+      "forks": 967,
       "downloads_total": 0,
       "downloads_30d": 0,
       "pushed_at": "2025-11-24T14:51:54Z"
     },
     "ida-pro-mcp": {
-      "stars": 13747,
+      "stars": 13756,
       "forks": 1700,
       "downloads_total": 0,
       "downloads_30d": 0,
       "pushed_at": "2026-12-02T01:21:22Z"
     },
     "hexstrike-ai": {
-      "stars": 14437,
-      "forks": 3039,
+      "stars": 14473,
+      "forks": 3048,
       "downloads_total": 0,
       "downloads_30d": 0,
       "pushed_at": "2026-08-03T14:33:09Z"
     },
     "mcp-use": {
-      "stars": 11072,
-      "forks": 1589,
+      "stars": 11074,
+      "forks": 1588,
       "downloads_total": 0,
       "downloads_30d": 0,
       "pushed_at": "2026-12-11T21:47:34Z"
     },
     "awslabs-mcp": {
-      "stars": 10022,
-      "forks": 1947,
+      "stars": 10027,
+      "forks": 1951,
       "downloads_total": 0,
       "downloads_30d": 0,
       "pushed_at": "2026-12-12T20:00:25Z"
@@ -958,19 +958,19 @@
     "browser-tools-mcp": {
       "stars": 7347,
       "forks": 542,
-      "downloads_total": 198004,
+      "downloads_total": 198011,
       "downloads_30d": 0,
       "pushed_at": "2026-10-28T19:06:19Z"
     },
     "firecrawl-mcp": {
-      "stars": 8061,
-      "forks": 972,
+      "stars": 8062,
+      "forks": 973,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-13T10:27:23Z"
+      "pushed_at": "2026-12-14T17:24:44Z"
     },
     "browsermcp": {
-      "stars": 7480,
+      "stars": 7487,
       "forks": 616,
       "downloads_total": 0,
       "downloads_30d": 0,
@@ -978,41 +978,41 @@
     },
     "xcodebuild-mcp": {
       "stars": 6648,
-      "forks": 333,
-      "downloads_total": 50262,
+      "forks": 334,
+      "downloads_total": 50540,
       "downloads_30d": 0,
       "pushed_at": "2026-12-12T03:39:18Z"
     },
     "mcp-atlassian": {
-      "stars": 6205,
-      "forks": 1478,
+      "stars": 6206,
+      "forks": 1479,
       "downloads_total": 0,
       "downloads_30d": 0,
       "pushed_at": "2026-12-13T04:05:21Z"
     },
     "mcp-playwright": {
       "stars": 5685,
-      "forks": 545,
+      "forks": 544,
       "downloads_total": 0,
       "downloads_30d": 0,
       "pushed_at": "2025-12-13T04:28:38Z"
     },
     "financetoolkit": {
-      "stars": 5626,
-      "forks": 664,
-      "downloads_total": 748,
-      "downloads_30d": 165,
-      "pushed_at": "2026-12-13T14:54:37Z"
+      "stars": 5630,
+      "forks": 665,
+      "downloads_total": 750,
+      "downloads_30d": 115,
+      "pushed_at": "2026-12-14T07:49:38Z"
     },
     "exa-mcp": {
-      "stars": 5330,
-      "forks": 422,
+      "stars": 5332,
+      "forks": 421,
       "downloads_total": 0,
       "downloads_30d": 0,
       "pushed_at": "2026-12-13T04:53:52Z"
     },
     "notion-mcp": {
-      "stars": 4747,
+      "stars": 4748,
       "forks": 659,
       "downloads_total": 0,
       "downloads_30d": 0,
@@ -1033,128 +1033,128 @@
       "pushed_at": "2026-08-27T01:50:14Z"
     },
     "code-graph-rag": {
-      "stars": 5480,
+      "stars": 5481,
       "forks": 746,
-      "downloads_total": 4027,
-      "downloads_30d": 632,
-      "pushed_at": "2026-12-13T16:05:57Z"
+      "downloads_total": 4034,
+      "downloads_30d": 639,
+      "pushed_at": "2026-12-14T01:38:25Z"
     },
     "excel-mcp": {
-      "stars": 4420,
+      "stars": 4421,
       "forks": 509,
-      "downloads_total": 1892,
-      "downloads_30d": 781,
-      "pushed_at": "2026-12-12T18:45:13Z"
+      "downloads_total": 1920,
+      "downloads_30d": 809,
+      "pushed_at": "2026-12-13T20:03:38Z"
     },
     "tabularis": {
-      "stars": 5701,
-      "forks": 465,
-      "downloads_total": 153400,
-      "downloads_30d": 21418,
-      "pushed_at": "2026-12-12T22:31:07Z"
+      "stars": 5758,
+      "forks": 469,
+      "downloads_total": 154668,
+      "downloads_30d": 22489,
+      "pushed_at": "2026-12-14T17:22:04Z"
     },
     "tradingview-mcp": {
-      "stars": 5412,
-      "forks": 1047,
+      "stars": 5414,
+      "forks": 1046,
       "downloads_total": 0,
       "downloads_30d": 0,
       "pushed_at": "2026-12-06T13:45:37Z"
     },
     "flint-chart": {
-      "stars": 4642,
+      "stars": 4643,
       "forks": 276,
       "downloads_total": 0,
       "downloads_30d": 0,
       "pushed_at": "2026-12-13T03:00:32Z"
     },
     "apify-mcp": {
-      "stars": 20605,
-      "forks": 543,
-      "downloads_total": 12606,
-      "downloads_30d": 550,
-      "pushed_at": "2026-12-13T07:55:20Z"
+      "stars": 20786,
+      "forks": 547,
+      "downloads_total": 12630,
+      "downloads_30d": 419,
+      "pushed_at": "2026-12-14T13:29:11Z"
     },
     "dbhub": {
-      "stars": 4130,
-      "forks": 384,
-      "downloads_total": 1798,
-      "downloads_30d": 456,
+      "stars": 4136,
+      "forks": 386,
+      "downloads_total": 1814,
+      "downloads_30d": 471,
       "pushed_at": "2026-12-10T16:24:31Z"
     },
     "mcp-grafana": {
-      "stars": 3770,
-      "forks": 526,
-      "downloads_total": 631204,
-      "downloads_30d": 35044,
-      "pushed_at": "2026-12-11T23:03:14Z"
+      "stars": 3775,
+      "forks": 528,
+      "downloads_total": 637440,
+      "downloads_30d": 37620,
+      "pushed_at": "2026-12-14T16:21:23Z"
     },
     "ghidra-mcp": {
-      "stars": 6497,
-      "forks": 423,
-      "downloads_total": 131167,
-      "downloads_30d": 13605,
+      "stars": 6498,
+      "forks": 424,
+      "downloads_total": 132353,
+      "downloads_30d": 14324,
       "pushed_at": "2026-12-13T05:09:54Z"
     },
     "postgres-mcp": {
-      "stars": 3537,
-      "forks": 410,
+      "stars": 3542,
+      "forks": 411,
       "downloads_total": 466,
       "downloads_30d": 0,
       "pushed_at": "2026-11-30T06:07:31Z"
     },
     "linkedin-mcp": {
-      "stars": 4476,
-      "forks": 800,
-      "downloads_total": 17090,
-      "downloads_30d": 689,
-      "pushed_at": "2026-12-13T05:26:51Z"
+      "stars": 4488,
+      "forks": 799,
+      "downloads_total": 17146,
+      "downloads_30d": 731,
+      "pushed_at": "2026-12-14T06:54:24Z"
     },
     "fli": {
-      "stars": 3564,
-      "forks": 436,
+      "stars": 3567,
+      "forks": 437,
       "downloads_total": 0,
       "downloads_30d": 0,
       "pushed_at": "2026-11-25T22:59:19Z"
     },
     "arxiv-mcp": {
-      "stars": 3339,
+      "stars": 3341,
       "forks": 266,
       "downloads_total": 798,
       "downloads_30d": 0,
       "pushed_at": "2026-12-11T23:48:47Z"
     },
     "google-workspace-mcp": {
-      "stars": 3656,
-      "forks": 1166,
-      "downloads_total": 9459,
-      "downloads_30d": 214,
-      "pushed_at": "2026-12-12T20:45:26Z"
+      "stars": 3661,
+      "forks": 1167,
+      "downloads_total": 9477,
+      "downloads_30d": 231,
+      "pushed_at": "2026-12-13T22:13:57Z"
     },
     "radar": {
-      "stars": 4421,
-      "forks": 291,
-      "downloads_total": 136068,
-      "downloads_30d": 22139,
-      "pushed_at": "2026-12-13T16:12:14Z"
+      "stars": 4441,
+      "forks": 293,
+      "downloads_total": 136595,
+      "downloads_30d": 22633,
+      "pushed_at": "2026-12-14T09:11:55Z"
     },
     "supabase-mcp": {
       "stars": 3056,
-      "forks": 466,
+      "forks": 469,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-11T22:11:24Z"
+      "pushed_at": "2026-12-14T06:53:22Z"
     },
     "mcp-proxy": {
-      "stars": 2861,
-      "forks": 299,
+      "stars": 2862,
+      "forks": 300,
       "downloads_total": 0,
       "downloads_30d": 0,
       "pushed_at": "2026-12-07T21:04:45Z"
     },
     "jadx-ai-mcp": {
-      "stars": 3105,
-      "forks": 299,
-      "downloads_total": 102458,
+      "stars": 3103,
+      "forks": 300,
+      "downloads_total": 102764,
       "downloads_30d": 0,
       "pushed_at": "2026-12-01T06:23:21Z"
     },
@@ -1163,45 +1163,45 @@
       "forks": 345,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-13T07:34:55Z"
+      "pushed_at": "2026-12-14T13:17:32Z"
     },
     "js-reverse-mcp": {
-      "stars": 3141,
+      "stars": 3143,
       "forks": 419,
       "downloads_total": 0,
       "downloads_30d": 0,
       "pushed_at": "2026-09-03T11:45:13Z"
     },
     "paper-search-mcp": {
-      "stars": 3310,
-      "forks": 322,
+      "stars": 3316,
+      "forks": 323,
       "downloads_total": 0,
       "downloads_30d": 0,
       "pushed_at": "2026-10-02T06:16:38Z"
     },
     "davinci-resolve-mcp": {
-      "stars": 4748,
-      "forks": 549,
+      "stars": 4772,
+      "forks": 554,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-13T15:57:46Z"
+      "pushed_at": "2026-12-14T17:32:22Z"
     },
     "pg-aiguide": {
-      "stars": 1894,
+      "stars": 1895,
       "forks": 123,
       "downloads_total": 0,
       "downloads_30d": 0,
       "pushed_at": "2026-12-12T23:06:39Z"
     },
     "slack-mcp-server": {
-      "stars": 1928,
-      "forks": 407,
-      "downloads_total": 44039,
+      "stars": 1929,
+      "forks": 408,
+      "downloads_total": 44606,
       "downloads_30d": 0,
       "pushed_at": "2026-07-16T17:14:22Z"
     },
     "stripe-agent-toolkit": {
-      "stars": 2133,
+      "stars": 2134,
       "forks": 407,
       "downloads_total": 0,
       "downloads_30d": 0,
@@ -1216,35 +1216,35 @@
     },
     "mcp-language-server": {
       "stars": 1628,
-      "forks": 153,
+      "forks": 154,
       "downloads_total": 0,
       "downloads_30d": 0,
       "pushed_at": "2026-03-01T23:27:09Z"
     },
     "minimax-mcp": {
       "stars": 1619,
-      "forks": 296,
+      "forks": 297,
       "downloads_total": 0,
       "downloads_30d": 0,
       "pushed_at": "2026-11-10T09:49:32Z"
     },
     "mcp-server-kubernetes": {
       "stars": 1621,
-      "forks": 293,
-      "downloads_total": 2178,
+      "forks": 294,
+      "downloads_total": 2179,
       "downloads_30d": 29,
       "pushed_at": "2026-12-07T05:14:25Z"
     },
     "mcp-server-qdrant": {
       "stars": 1587,
-      "forks": 313,
+      "forks": 314,
       "downloads_total": 0,
       "downloads_30d": 0,
       "pushed_at": "2026-12-04T00:13:00Z"
     },
     "brave-search-mcp": {
-      "stars": 1633,
-      "forks": 245,
+      "stars": 1635,
+      "forks": 246,
       "downloads_total": 0,
       "downloads_30d": 0,
       "pushed_at": "2026-12-12T14:12:32Z"
@@ -1257,14 +1257,14 @@
       "pushed_at": "2026-10-28T19:14:33Z"
     },
     "mcp-neo4j": {
-      "stars": 997,
+      "stars": 998,
       "forks": 265,
-      "downloads_total": 2015,
+      "downloads_total": 2021,
       "downloads_30d": 0,
       "pushed_at": "2026-09-09T16:31:34Z"
     },
     "mcp-clickhouse": {
-      "stars": 929,
+      "stars": 930,
       "forks": 214,
       "downloads_total": 0,
       "downloads_30d": 0,
@@ -1273,16 +1273,16 @@
     "elasticsearch-mcp": {
       "stars": 744,
       "forks": 167,
-      "downloads_total": 18051,
-      "downloads_30d": 27,
-      "pushed_at": "2026-12-10T20:02:10Z"
+      "downloads_total": 18093,
+      "downloads_30d": 30,
+      "pushed_at": "2026-12-14T15:47:32Z"
     },
     "mcp-redis": {
       "stars": 648,
       "forks": 130,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-11T15:52:48Z"
+      "pushed_at": "2026-12-14T12:26:26Z"
     },
     "mcp-server-milvus": {
       "stars": 245,
@@ -1292,11 +1292,11 @@
       "pushed_at": "2026-08-11T02:22:58Z"
     },
     "blender-mcp": {
-      "stars": 38744,
-      "forks": 3599,
+      "stars": 39004,
+      "forks": 3636,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-13T16:05:44Z"
+      "pushed_at": "2026-12-14T16:32:57Z"
     },
     "mcp-obsidian": {
       "stars": 4583,
@@ -1307,55 +1307,55 @@
     },
     "mongodb-mcp-server": {
       "stars": 1171,
-      "forks": 302,
-      "downloads_total": 406,
-      "downloads_30d": 42,
-      "pushed_at": "2026-12-12T00:02:06Z"
+      "forks": 304,
+      "downloads_total": 409,
+      "downloads_30d": 45,
+      "pushed_at": "2026-12-14T16:53:36Z"
     },
     "tavily-mcp": {
-      "stars": 2518,
+      "stars": 2522,
       "forks": 315,
       "downloads_total": 0,
       "downloads_30d": 0,
       "pushed_at": "2026-12-12T17:42:03Z"
     },
     "kubernetes-mcp-server": {
-      "stars": 2320,
+      "stars": 2322,
       "forks": 499,
-      "downloads_total": 166642,
-      "downloads_30d": 16553,
-      "pushed_at": "2026-12-11T20:56:31Z"
+      "downloads_total": 168019,
+      "downloads_30d": 4862,
+      "pushed_at": "2026-12-14T15:51:41Z"
     },
     "git-mcp": {
-      "stars": 8558,
+      "stars": 8560,
       "forks": 769,
       "downloads_total": 0,
       "downloads_30d": 0,
       "pushed_at": "2026-05-08T14:21:24Z"
     },
     "mcp-toolbox": {
-      "stars": 17221,
-      "forks": 1854,
+      "stars": 17243,
+      "forks": 1858,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T03:01:20Z"
+      "pushed_at": "2026-12-14T14:27:25Z"
     },
     "figma-context-mcp": {
-      "stars": 16439,
-      "forks": 1312,
+      "stars": 16441,
+      "forks": 1311,
       "downloads_total": 0,
       "downloads_30d": 0,
       "pushed_at": "2026-12-08T06:30:42Z"
     },
     "telegram-mcp": {
-      "stars": 2234,
-      "forks": 576,
+      "stars": 2242,
+      "forks": 579,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-13T16:09:22Z"
+      "pushed_at": "2026-12-14T08:36:43Z"
     },
     "youtube-transcript-mcp": {
-      "stars": 614,
+      "stars": 616,
       "forks": 104,
       "downloads_total": 0,
       "downloads_30d": 0,
@@ -1434,9 +1434,9 @@
     "airflow-mcp": {
       "stars": 54,
       "forks": 15,
-      "downloads_total": 26,
-      "downloads_30d": 3,
-      "pushed_at": "2026-12-12T15:27:37Z"
+      "downloads_total": 28,
+      "downloads_30d": 5,
+      "pushed_at": "2026-12-14T13:35:45Z"
     },
     "figma-flutter-mcp": {
       "stars": 245,
@@ -1481,7 +1481,7 @@
       "pushed_at": "2026-01-22T18:15:12Z"
     },
     "mcp-gateway": {
-      "stars": 941,
+      "stars": 942,
       "forks": 99,
       "downloads_total": 0,
       "downloads_30d": 0,
@@ -1523,8 +1523,8 @@
       "pushed_at": "2026-04-05T00:29:07Z"
     },
     "godot-mcp": {
-      "stars": 7040,
-      "forks": 570,
+      "stars": 7067,
+      "forks": 574,
       "downloads_total": 0,
       "downloads_30d": 0,
       "pushed_at": "2026-04-16T23:37:00Z"
@@ -1532,22 +1532,22 @@
     "x-reader": {
       "stars": 1000,
       "forks": 99,
-      "downloads_total": 1269,
+      "downloads_total": 1392,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-12T06:58:14Z"
+      "pushed_at": "2026-12-14T16:11:34Z"
     },
     "mcpvault": {
-      "stars": 1755,
+      "stars": 1757,
       "forks": 135,
       "downloads_total": 0,
       "downloads_30d": 0,
-      "pushed_at": "2026-12-13T09:19:34Z"
+      "pushed_at": "2026-12-14T14:24:14Z"
     },
     "obsidian-local-rest": {
-      "stars": 3287,
+      "stars": 3293,
       "forks": 369,
-      "downloads_total": 2739900,
-      "downloads_30d": 92980,
+      "downloads_total": 2746152,
+      "downloads_30d": 98504,
       "pushed_at": "2026-11-27T02:37:36Z"
     },
     "google-docs-mcp": {
@@ -1559,7 +1559,7 @@
     },
     "mcp-server-youtube": {
       "stars": 621,
-      "forks": 151,
+      "forks": 152,
       "downloads_total": 0,
       "downloads_30d": 0,
       "pushed_at": "2026-08-08T22:55:53Z"
@@ -1586,10 +1586,10 @@
       "pushed_at": "2026-07-31T01:37:16Z"
     },
     "harbor": {
-      "stars": 3298,
+      "stars": 3299,
       "forks": 248,
-      "downloads_total": 77338,
-      "downloads_30d": 355,
+      "downloads_total": 77577,
+      "downloads_30d": 379,
       "pushed_at": "2026-12-07T11:08:24Z"
     },
     "gitlab-mr-mcp": {
@@ -1600,10 +1600,10 @@
       "pushed_at": "2026-04-02T13:12:19Z"
     },
     "figma-mcp-bridge": {
-      "stars": 1032,
-      "forks": 138,
-      "downloads_total": 13139,
-      "downloads_30d": 1274,
+      "stars": 1036,
+      "forks": 139,
+      "downloads_total": 13235,
+      "downloads_30d": 1369,
       "pushed_at": "2026-11-25T22:58:26Z"
     },
     "tradingview-chart-mcp": {
@@ -1621,8 +1621,8 @@
       "pushed_at": "2026-12-11T19:48:33Z"
     },
     "graphiti-memory": {
-      "stars": 33520,
-      "forks": 3464,
+      "stars": 33547,
+      "forks": 3468,
       "downloads_total": 0,
       "downloads_30d": 0,
       "pushed_at": "2026-12-11T17:02:43Z"
